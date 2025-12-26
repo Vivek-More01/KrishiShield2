@@ -1,0 +1,16 @@
+Year,Month,Is_NAFED_Active,Buffer_Mode,Intervention_Price (₹/Qtl),Arrivals_to_Buffer_Ratio
+2023,Jan,0,None,0,0.00
+,Feb - Mar,1,Procurement,900,0.15
+,Apr - May,0,None,0,0.00
+,Jun - Jul,1,Procurement,"1,724",0.12
+,Aug - Dec,1,Release,"2,500",0.08
+---,---,---:,:---,:---:,:---:
+2024,Jan - Mar,0,None,0,0.00
+,Apr - Jul,1,Procurement,"2,833",0.18
+,Aug,0,None,0,0.00
+,Sep - Dec,1,Release,"3,500",0.10
+---,---,---:,:---,:---:,:---:
+2025,Jan - May,0,None,0,0.00
+,Jun - Aug,1,Procurement,"1,675",0.22
+,Sep - Nov,1,Release,"2,400",0.14
+,Dec,1,Release,"2,400",0.12
